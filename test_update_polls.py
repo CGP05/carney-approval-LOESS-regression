@@ -1,8 +1,7 @@
 import pandas as pd
 import unittest
 
-from update_polls import clean_cell, parse_date, parse_percent
-
+import update_polls
 
 class TestUpdatePolls(unittest.TestCase):
     def setUp(self):

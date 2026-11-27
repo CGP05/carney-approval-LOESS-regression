@@ -4,13 +4,6 @@ import unittest
 import update_polls
 
 class TestUpdatePolls(unittest.TestCase):
-    def setUp(self):
-        # Prepare any shared test data here
-        self.sample_cell = "'''65%'''"
-
-    def tearDown(self):
-        # Clean up any resources if needed (currently none)
-        pass
 
     def test_clean_cell(self):
         self.assertEqual(clean_cell(self.sample_cell), "65%")

@@ -126,7 +126,9 @@ def parse_date(cell: str) -> pd.Timestamp | None:
     """
     Parse a date from a wikitext cell.
     """
-    raw_date = clean_cell(cell)
+    # Unwrap {{dts|November 18, 2026}} -> November 18, 2026
+    match = re.search(r"\{\{\s*dts\s*\|\s*([^}|]+?)\s*(?:\||\}\})", cell)
+    raw_date = match.group(1) if match else clean_cell(cell)
 
     if not raw_date:
         return None
@@ -178,7 +180,7 @@ def parse_row(cells):
 
     approve = parse_percent(cells[3])
     disapprove = parse_percent(cells[4])
-    net = parse_percent(cells[8]).lstrip("+")
+    net = parse_percent(cells[9]).lstrip("+")
 
     return {
         "Polling_firm": firm,

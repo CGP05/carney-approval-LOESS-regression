@@ -1,3 +1,4 @@
+-- This SQL query calculates the average approval percentage and the count of polls for each polling method in the 'carney_polls' table.
 SELECT 
     Polling_method,
     AVG(CAST(Replace(Approve, '%', '') AS REAL)) as avg_approval,

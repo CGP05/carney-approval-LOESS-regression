@@ -1,3 +1,4 @@
+-- Used this SQL query to select the 3 poll entries with an invalid/blank polling method by their known approval values. The query retrieves all columns from the 'carney_polls' table where the 'Approve' column matches any of the specified values ('45', '42', '41').
 SELECT *
 FROM carney_polls
 WHERE Approve IN ('45', '42', '41')

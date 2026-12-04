@@ -1,4 +1,4 @@
-﻿Polling_firm,Last_date_of_polling,Approve,Disapprove,Unsure/neither,Margin_of_error,Sample_size,Polling_method,Net_approval
+Polling_firm,Last_date_of_polling,Approve,Disapprove,Unsure/neither,Margin_of_error,Sample_size,Polling_method,Net_approval
 Abacus Data,18-Nov-26,55%,30%,15%,±2.1 pp,"2,000",Online,
 Léger,16-Nov-26,59%,34%,7%,±2.5 pp,"1,522",Online,
 Liaison Strategies,14-Nov-26,64%,28%,8%,±3.1 pp,"1,000",IVR,36%
